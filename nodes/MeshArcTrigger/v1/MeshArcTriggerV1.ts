@@ -20,6 +20,9 @@ export class MeshArcTriggerV1 implements INodeType {
 	constructor(baseDescription: INodeTypeBaseDescription) {
 		this.description = {
 			...baseDescription,
+			// Stated here as well as in the base description: the lint rule that
+			// exempts triggers reads it from this object.
+			group: ['trigger'],
 			version: 1,
 			subtitle: 'Page changed',
 			defaults: { name: 'MeshArc Trigger' },
