@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+No change to what the nodes or the credential do. MeshArc Trigger's two versions now state `group: ['trigger']` in their own descriptions as well as the shared one (the same value), so n8n's community-package scan, whose resource/operation rule exempts only triggers it can see, no longer reports them as regular nodes without an Operation field. Built with `@n8n/node-cli` 1.4.1.
+
 ## 0.2.1
 
 No change to the nodes or the credential. The README now explains installing MeshArc as a verified community node from the nodes panel, on n8n Cloud or self-hosted, with installing from npm as the fallback.
