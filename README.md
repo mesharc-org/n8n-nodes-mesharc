@@ -11,7 +11,15 @@ Both can also be used as tools by n8n's AI Agent.
 
 ## Installation
 
-In n8n, go to **Settings → Community Nodes → Install**, enter `n8n-nodes-mesharc`, and confirm. See n8n's [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) for details.
+MeshArc is a verified community node, so it installs from inside n8n, on n8n Cloud or self-hosted:
+
+1. Open a workflow and the nodes panel (**+**, or press **N**).
+2. Search for **MeshArc**. It appears under **More from the community**.
+3. Select it and click **Install**.
+
+Only an instance owner or admin can install it; after that, every member of the instance can use it. See n8n's guide to [installing verified community nodes](https://docs.n8n.io/integrations/community-nodes/installation-and-management/install-verified-community-nodes).
+
+**Self-hosted, with verified nodes switched off?** An owner or admin can install it from npm instead: go to **Settings → Community Nodes → Install**, enter `n8n-nodes-mesharc`, and confirm. See n8n's [GUI installation guide](https://docs.n8n.io/integrations/community-nodes/installation-and-management/gui-installation).
 
 ## Credentials
 
