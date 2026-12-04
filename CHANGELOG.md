@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+No change to the nodes or the credential. The README now explains installing MeshArc as a verified community node from the nodes panel, on n8n Cloud or self-hosted, with installing from npm as the fallback.
+
 ## 0.2.0
 
 - **MeshArc Trigger is instant.** Version 2 of the trigger subscribes to the project when the workflow is activated, and MeshArc sends each finished run as it happens, signed with a secret of the subscription's own. Deactivating the workflow removes the subscription. The items are the same as before. It needs an n8n that MeshArc can reach from the internet, and an API key that can write.
